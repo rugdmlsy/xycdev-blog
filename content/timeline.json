@@ -1,6 +1,19 @@
 {
   "entries": [
     {
+      "id": "7862b28a-d324-4362-be14-b19c64cadcca",
+      "date": "2026-12-02",
+      "tags": [
+        "news",
+        "model-release"
+      ],
+      "content": {
+        "zh": "Google 发布 Gemini 4 Live。",
+        "en": "Google released Gemini 4 Live."
+      },
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
+    },
+    {
       "id": "e0c010e1-dc4b-4f22-9aba-4cdd3861186c",
       "date": "2026-11-22T16:00:00.000Z",
       "tags": [
