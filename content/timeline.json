@@ -1,6 +1,19 @@
 {
   "entries": [
     {
+      "id": "8b4720fe-3516-4881-b36a-b6bcc8fbae34",
+      "date": "2026-12-04",
+      "tags": [
+        "news",
+        "model-release"
+      ],
+      "content": {
+        "zh": "Qwen 发布 Qwen4-35B-A3B / Qwen4。",
+        "en": "Qwen released Qwen4-35B-A3B / Qwen4."
+      },
+      "url": "https://github.com/QwenLM/Qwen4#news"
+    },
+    {
       "id": "7862b28a-d324-4362-be14-b19c64cadcca",
       "date": "2026-12-02",
       "tags": [
