@@ -1,6 +1,32 @@
 {
   "entries": [
     {
+      "id": "66e27189-6b34-4aba-96dc-bc55f3044612",
+      "date": "2026-12-11T19:15:24.417Z",
+      "tags": [
+        "news",
+        "model-release"
+      ],
+      "content": {
+        "zh": "OpenAI 发布 GPT-6.3。",
+        "en": "OpenAI released GPT-6.3."
+      },
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+    },
+    {
+      "id": "b3a9cedd-421f-4512-a12a-20205ec824a3",
+      "date": "2026-12-11T19:15:24.417Z",
+      "tags": [
+        "news",
+        "model-release"
+      ],
+      "content": {
+        "zh": "OpenAI 发布 gpt 6.3 astra。",
+        "en": "OpenAI released gpt 6.3 astra."
+      },
+      "url": "https://developers.openai.com/api/docs/models/gpt-6.3-astra"
+    },
+    {
       "id": "8b4720fe-3516-4881-b36a-b6bcc8fbae34",
       "date": "2026-12-04",
       "tags": [
