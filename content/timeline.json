@@ -1,6 +1,19 @@
 {
   "entries": [
     {
+      "id": "8865e7be-2faa-486b-8c2a-40553efb2f6d",
+      "date": "2026-12-14",
+      "tags": [
+        "news",
+        "model-release"
+      ],
+      "content": {
+        "zh": "DeepSeek 发布 DeepSeek-V4.1-Flash-1214。",
+        "en": "DeepSeek released DeepSeek-V4.1-Flash-1214."
+      },
+      "url": "https://api-docs.deepseek.com/news/news261214/"
+    },
+    {
       "id": "66e27189-6b34-4aba-96dc-bc55f3044612",
       "date": "2026-12-11T19:15:24.417Z",
       "tags": [
