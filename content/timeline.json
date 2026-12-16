@@ -1,6 +1,19 @@
 {
   "entries": [
     {
+      "id": "2c03bef0-590f-4fcf-b0ec-c27883326c3a",
+      "date": "2026-12-16T00:00:00.000Z",
+      "tags": [
+        "news",
+        "model-release"
+      ],
+      "content": {
+        "zh": "Meta 发布 Muse Video 2 / Muse Image 2。",
+        "en": "Meta released Muse Video 2 / Muse Image 2."
+      },
+      "url": "https://research.meta.ai/blog/muse-video2-and-image2"
+    },
+    {
       "id": "486c090d-5005-490e-b9f5-1da6697c044f",
       "date": "2026-12-16T09:26:09.000Z",
       "tags": [
