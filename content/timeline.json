@@ -1,6 +1,110 @@
 {
   "entries": [
     {
+      "id": "486c090d-5005-490e-b9f5-1da6697c044f",
+      "date": "2026-12-16T09:26:09.000Z",
+      "tags": [
+        "news",
+        "model-release"
+      ],
+      "content": {
+        "zh": "ByteDance Seed 发布 Seed Full-Duplex Speech LLM。",
+        "en": "ByteDance Seed released Seed Full-Duplex Speech LLM."
+      },
+      "url": "https://seed.bytedance.com/en/blog/introducing-seed-full-duplex-speech-llm-attentive-listening-robust-interference-suppression-enabling-more-natural-interaction"
+    },
+    {
+      "id": "8c22999f-74f7-44b9-b6a9-088860b7c6f0",
+      "date": "2026-12-16T09:06:24.000Z",
+      "tags": [
+        "news",
+        "model-release"
+      ],
+      "content": {
+        "zh": "ByteDance Seed 发布 Seedance 1.5 pro。",
+        "en": "ByteDance Seed released Seedance 1.5 pro."
+      },
+      "url": "https://seed.bytedance.com/en/blog/sound-and-vision-all-in-one-take-the-official-release-of-seedance-1-5-pro"
+    },
+    {
+      "id": "b015259e-eb79-405b-8868-2f65c52ac7af",
+      "date": "2026-12-16T09:06:22.000Z",
+      "tags": [
+        "news",
+        "model-release"
+      ],
+      "content": {
+        "zh": "ByteDance Seed 发布 Seed1.8。",
+        "en": "ByteDance Seed released Seed1.8."
+      },
+      "url": "https://seed.bytedance.com/en/blog/official-release-of-seed1-8-a-generalized-agentic-model"
+    },
+    {
+      "id": "3355d454-4bde-469e-934a-f3efdc274248",
+      "date": "2026-12-16T09:06:20.000Z",
+      "tags": [
+        "news",
+        "model-release"
+      ],
+      "content": {
+        "zh": "ByteDance Seed 发布 Seedance 2.0。",
+        "en": "ByteDance Seed released Seedance 2.0."
+      },
+      "url": "https://seed.bytedance.com/en/blog/seedance-2-0-official-launch"
+    },
+    {
+      "id": "26d6f40c-d966-46bf-b688-ee99e8a3e486",
+      "date": "2026-12-16T09:06:17.000Z",
+      "tags": [
+        "news",
+        "model-release"
+      ],
+      "content": {
+        "zh": "ByteDance Seed 发布 Seedream 5.0 Lite。",
+        "en": "ByteDance Seed released Seedream 5.0 Lite."
+      },
+      "url": "https://seed.bytedance.com/en/blog/deeper-thinking-more-accurate-generation-introducing-seedream-5-0-lite"
+    },
+    {
+      "id": "ecfcf1a3-55f3-4256-b97e-985a6192db4b",
+      "date": "2026-12-16T09:06:16.000Z",
+      "tags": [
+        "news",
+        "model-release"
+      ],
+      "content": {
+        "zh": "ByteDance Seed 发布 Seed 2.0。",
+        "en": "ByteDance Seed released Seed 2.0."
+      },
+      "url": "https://seed.bytedance.com/en/blog/seed-2-0-official-launch"
+    },
+    {
+      "id": "35754fd8-010a-440e-92ee-72482b7228e9",
+      "date": "2026-12-16T09:06:09.000Z",
+      "tags": [
+        "news",
+        "model-release"
+      ],
+      "content": {
+        "zh": "ByteDance Seed 发布 Seed2.1。",
+        "en": "ByteDance Seed released Seed2.1."
+      },
+      "url": "https://seed.bytedance.com/en/blog/seed2-1-officially-released-advancing-ai-productivity"
+    },
+    {
+      "id": "09161cc0-6022-475a-930b-a0f30ca3206d",
+      "date": "2026-12-16T09:06:06.000Z",
+      "tags": [
+        "news",
+        "model-release"
+      ],
+      "content": {
+        "zh": "ByteDance Seed 发布 Seedream 5.0 Pro。",
+        "en": "ByteDance Seed released Seedream 5.0 Pro."
+      },
+      "url": "https://seed.bytedance.com/en/blog/beyond-generation-it-understands-design-introducing-seedream-5-0-pro"
+    },
+    {
       "id": "8865e7be-2faa-486b-8c2a-40553efb2f6d",
       "date": "2026-12-14",
       "tags": [
