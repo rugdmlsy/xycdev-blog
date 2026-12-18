@@ -1,6 +1,32 @@
 {
   "entries": [
     {
+      "id": "f6d7b4a3-424b-463f-a6a8-f64c02dd6eb6",
+      "date": "2026-12-18T16:37:35.838Z",
+      "tags": [
+        "news",
+        "model-release"
+      ],
+      "content": {
+        "zh": "OpenAI 发布 gpt live 1 2。",
+        "en": "OpenAI released gpt live 1 2."
+      },
+      "url": "https://openai.com/index/introducing-gpt-live-1-2/"
+    },
+    {
+      "id": "32f06e31-8806-4fb9-9c23-4198cfba1a53",
+      "date": "2026-12-18T16:37:35.838Z",
+      "tags": [
+        "news",
+        "model-release"
+      ],
+      "content": {
+        "zh": "OpenAI 发布 gpt live 1.2。",
+        "en": "OpenAI released gpt live 1.2."
+      },
+      "url": "https://developers.openai.com/api/docs/models/gpt-live-1.2"
+    },
+    {
       "id": "2c03bef0-590f-4fcf-b0ec-c27883326c3a",
       "date": "2026-12-16T00:00:00.000Z",
       "tags": [
