@@ -1,6 +1,19 @@
 {
   "entries": [
     {
+      "id": "53230f77-9894-4846-9177-37977dc790c8",
+      "date": "2026-12-18",
+      "tags": [
+        "news",
+        "model-release"
+      ],
+      "content": {
+        "zh": "Anthropic 发布 Claude Opus 5.6 / Claude Sonnet 5.6。",
+        "en": "Anthropic released Claude Opus 5.6 / Claude Sonnet 5.6."
+      },
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+    },
+    {
       "id": "f6d7b4a3-424b-463f-a6a8-f64c02dd6eb6",
       "date": "2026-12-18T16:37:35.838Z",
       "tags": [
