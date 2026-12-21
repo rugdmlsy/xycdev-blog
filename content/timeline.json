@@ -1,6 +1,19 @@
 {
   "entries": [
     {
+      "id": "a435a35a-863f-48cd-b7b1-40dcd5970858",
+      "date": "2026-12-21T20:46:21.494Z",
+      "tags": [
+        "news",
+        "model-release"
+      ],
+      "content": {
+        "zh": "OpenAI 发布 gpt 6.2 cyber。",
+        "en": "OpenAI released gpt 6.2 cyber."
+      },
+      "url": "https://developers.openai.com/api/docs/models/gpt-6.2-cyber"
+    },
+    {
       "id": "53230f77-9894-4846-9177-37977dc790c8",
       "date": "2026-12-18",
       "tags": [
