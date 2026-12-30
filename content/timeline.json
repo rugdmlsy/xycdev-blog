@@ -1,6 +1,84 @@
 {
   "entries": [
     {
+      "id": "4751774f-9f14-492c-9e4b-13c76d21bd6a",
+      "date": "2026-12-30T08:50:18.382Z",
+      "tags": [
+        "news",
+        "model-release"
+      ],
+      "content": {
+        "zh": "Moonshot AI 发布 Kimi K2-Instruct-0905 / Kimi K2。",
+        "en": "Moonshot AI released Kimi K2-Instruct-0905 / Kimi K2."
+      },
+      "url": "https://www.kimi.com/en/blog/kimi-k2-instruct-0905"
+    },
+    {
+      "id": "e740b73a-322e-4e11-8091-15b17b72d00f",
+      "date": "2026-12-30T08:50:18.240Z",
+      "tags": [
+        "news",
+        "model-release"
+      ],
+      "content": {
+        "zh": "Moonshot AI 发布 Kimi-VL / Kimi-VL-A3B。",
+        "en": "Moonshot AI released Kimi-VL / Kimi-VL-A3B."
+      },
+      "url": "https://www.kimi.com/en/blog/kimi-vl"
+    },
+    {
+      "id": "1d7e31e5-5621-4f17-9e54-f85e153211ee",
+      "date": "2026-12-30T08:50:17.974Z",
+      "tags": [
+        "news",
+        "model-release"
+      ],
+      "content": {
+        "zh": "Moonshot AI 发布 Kimi k1.5。",
+        "en": "Moonshot AI released Kimi k1.5."
+      },
+      "url": "https://www.kimi.com/en/blog/kimi-k1-5"
+    },
+    {
+      "id": "a40869be-1e55-4f98-827a-075b37d916ca",
+      "date": "2026-12-30T08:50:17.667Z",
+      "tags": [
+        "news",
+        "model-release"
+      ],
+      "content": {
+        "zh": "Moonshot AI 发布 Kimi-Dev / Kimi-Dev-72B。",
+        "en": "Moonshot AI released Kimi-Dev / Kimi-Dev-72B."
+      },
+      "url": "https://www.kimi.com/en/blog/kimi-dev"
+    },
+    {
+      "id": "89e0209c-529a-4883-93cb-8ef222c7bdad",
+      "date": "2026-12-30T08:50:17.313Z",
+      "tags": [
+        "news",
+        "model-release"
+      ],
+      "content": {
+        "zh": "Moonshot AI 发布 Kimi-Audio。",
+        "en": "Moonshot AI released Kimi-Audio."
+      },
+      "url": "https://www.kimi.com/en/blog/kimi-audio"
+    },
+    {
+      "id": "9fe938b3-0324-4ccc-9e05-f625053281ee",
+      "date": "2026-12-30T08:50:16.747Z",
+      "tags": [
+        "news",
+        "model-release"
+      ],
+      "content": {
+        "zh": "Moonshot AI 发布 Kimi-Researcher。",
+        "en": "Moonshot AI released Kimi-Researcher."
+      },
+      "url": "https://www.kimi.com/en/blog/kimi-researcher"
+    },
+    {
       "id": "0a1b21f9-f69d-491b-8884-c97b55f2cf35",
       "date": "2026-12-22",
       "tags": [
